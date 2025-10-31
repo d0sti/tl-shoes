@@ -1,0 +1,29 @@
+.text-top-border{
+	margin: 40px 0;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+	border-radius: 6px;
+	text-align: center;
+	background-color: white;
+	padding: 20px 55px;
+	border-top:2px solid #0035D5 ;
+}
+
+.text-top-border h2{
+	margin: 0px auto 15px auto;
+	width: 160px;
+	border-radius: 6px;
+	border-bottom:2px solid #0035D5 ;
+}
+
+.text-top-border p{
+	margin: 15px;
+}
+
+.text-top-border i{
+	font-weight: 600;
+	color: #0035D5 ;
+}
+
+
+
+
